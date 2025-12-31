@@ -70,12 +70,7 @@ CREATE TABLE Scores (
     Difficulty INT,
     GameDate DATETIME DEFAULT GETDATE()
 );
-
-Tamamdır kuzen, senin için o README dosyasını en baştan, eksiksiz ve tertemiz bir şekilde tekrar hazırladım.
-
-Bunu direkt kopyalayıp GitHub'daki README.md dosyanın içine yapıştırabilirsin.
-
-Markdown
+```
 
 # 🎲 Sayı Tahmin Oyunu (Number Guessing Game)
 
@@ -137,10 +132,12 @@ CREATE TABLE Scores (
     Difficulty INT,
     GameDate DATETIME DEFAULT GETDATE()
 );
+```
+
 2. Bağlantı Adresini Güncelleyin
 Proje içerisindeki SqlConnection satırını kendi SQL sunucunuza göre düzenleyin:
 
-SqlConnection baglanti = new SqlConnection("Data Source=.;Initial Catalog=SayiTahminDB;Integrated Security=True");
+``` SqlConnection baglanti = new SqlConnection("Data Source=.;Initial Catalog=SayiTahminDB;Integrated Security=True"); ```
 
 💻 Kullanılan Teknolojiler
 Programlama Dili: C#
